@@ -1,0 +1,16 @@
+[
+    {
+        "id": "INV-744105",
+        "item_name": "Alcohol",
+        "category": "Hygiene",
+        "quantity": 5,
+        "unit": "100"
+    },
+    {
+        "id": "INV-FD2CC1",
+        "item_name": "biscuits",
+        "category": "Food",
+        "quantity": 10,
+        "unit": "10"
+    }
+]

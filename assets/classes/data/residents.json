@@ -1,0 +1,23 @@
+[
+    {
+        "id": "RES-72A351",
+        "display_name": "jam",
+        "age_group": "19",
+        "status": "Transitioning",
+        "date_added": "2026-12-17"
+    },
+    {
+        "id": "RES-D3CE14",
+        "display_name": "marie santos",
+        "age_group": "30",
+        "status": "Active",
+        "date_added": "2026-12-17"
+    },
+    {
+        "id": "RES-944E2D",
+        "display_name": "may flores",
+        "age_group": "45",
+        "status": "Discharged",
+        "date_added": "2026-11-17"
+    }
+]
